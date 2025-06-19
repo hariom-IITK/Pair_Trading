@@ -1,23 +1,23 @@
 # Pair_Trading
 
-Cointegration-Based Pairs Trading Strategy (NSE Stocks)
+#Cointegration-Based Pairs Trading Strategy (NSE Stocks)
 
-Overview
+#Overview
 This project implements a statistical arbitrage strategy using pairs trading on Indian equity stocks. We identify stock pairs that move together over time (i.e., are co-integrated) and build a market-neutral trading strategy based on their spread behavior.
 
-Objective
+#Objective
 Use Cointegration tests to identify stock pairs with long-term relationships.
 
 Construct a trading strategy using z-score of spread for buy/sell signal generation.
 
 Backtest the performance of the strategy on real stock data.
 
-Tools & Libraries
+#Tools & Libraries
 Python, pandas, statsmodels, matplotlib, yfinance, pandas_datareader
 
-Statistical Techniques: Cointegration (Engle-Granger test), ADF Test, Rolling Mean/Std Dev, Z-Score
+#Statistical Techniques: Cointegration (Engle-Granger test), ADF Test, Rolling Mean/Std Dev, Z-Score
 
-Methodology
+#Methodology
 Data Collection
 Downloaded adjusted close prices of 48 NSE-listed stocks (2013–2021) using Yahoo Finance API.
 
@@ -38,7 +38,7 @@ Exit when Z-score reverts toward 0.
 Backtesting
 Implemented trading logic and calculated cumulative hedged PnL.
 
-Results
+#Results
 Best Pair: HDFC.NS & BAJAJFINSV.NS
 
 Profit in test window (Nov 2020 – Jun 2021): ₹1,152
